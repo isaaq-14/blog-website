@@ -58,7 +58,7 @@ export const posts = [
   {
     id: "8",
     slug: "react-and-vite",
-    title: "Why Vite is better than Create React App",
+    title: "Chhota Bheem",
     date: "2026-05-26",
     excerpt: "A quick look at modern static site tooling.",
     content: "Vite leverages native ES modules to provide incredibly fast hot module replacement and optimized static builds."
